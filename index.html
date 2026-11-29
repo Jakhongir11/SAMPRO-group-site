@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SAMPRO GROUP — автоматизация бизнеса, POS-системы, оборудование</title>
+<meta name="description" content="SAMPRO GROUP, Самарканд: POS-системы, автоматизация ресторанов и магазинов, складской учёт, торговое оборудование. Тарифы Paloma365.">
+<meta property="og:title" content="SAMPRO GROUP — Автоматизация бизнеса. Технологии для роста.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232f7bff'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='20' y='20' width='24' height='24' rx='4' fill='none' stroke='%23071426' stroke-width='6' transform='rotate(45 32 32)'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071426;--bg2:#050A12;--text:#f2f6fc;--mut:#9fb0c8;--bl:#2f7bff;--cy:#22d3ee;--pu:#8b5cf6;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.1);color-scheme:dark;
+--fd:"Unbounded","Trebuchet MS",system-ui,sans-serif;--fb:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+body{background:linear-gradient(var(--bg),var(--bg2));background-color:var(--bg);color:var(--text);font:400 16px/1.6 var(--fb);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(5,10,18,.9);z-index:60}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:8px}
+.w{width:min(1140px,100% - 36px);margin-inline:auto}
+section{padding:92px 0}
+h1,h2,h3{font-family:var(--fd);font-weight:500;line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(1.5rem,3.6vw,2.4rem);max-width:22ch}
+.sub{color:var(--mut);max-width:60ch;margin-top:14px}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;background:rgba(5,10,18,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.logo{font:600 .95rem var(--fd);display:flex;align-items:center;gap:9px}
+.logo i{width:24px;height:24px;border-radius:7px;background:linear-gradient(135deg,var(--bl),var(--cy))}
+.logo span{color:var(--mut);font-weight:500}
+nav{display:flex;gap:22px}nav a{font-size:.9rem;color:var(--mut);transition:color .2s}nav a:hover{color:var(--text)}
+.tools{display:flex;gap:8px;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--mut);padding:0 11px;height:36px;font-weight:600;font-size:.8rem;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--bl);color:#fff}
+.burger{display:none;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:12px;border:1px solid transparent;font-weight:600;font-size:.94rem;cursor:pointer;transition:transform .25s,box-shadow .25s,border-color .25s;color:#fff}
+.bp{background:linear-gradient(135deg,var(--bl),#1c5fe0);box-shadow:0 8px 26px -10px var(--bl)}
+.bp:hover{transform:translateY(-2px);box-shadow:0 12px 32px -8px var(--bl)}
+.bg{background:var(--card);border-color:var(--line)}.bg:hover{border-color:var(--cy);transform:translateY(-2px)}
+.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:700px;height:700px;right:-220px;top:50%;translate:0 -50%;background:radial-gradient(circle,rgba(47,123,255,.3),rgba(139,92,246,.1) 45%,transparent 68%)}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;position:relative}
+.hero h1{font-size:clamp(2rem,5vw,3.8rem)}
+.hero h1 em{font-style:normal;color:var(--cy)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.grid{display:grid;gap:16px;margin-top:44px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.card{padding:26px;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.45);box-shadow:0 18px 40px -22px var(--cy)}
+.card h3{font-size:.98rem;margin-bottom:10px}.card p{color:var(--mut);font-size:.93rem}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.tab{padding:11px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600;font-size:.9rem}
+.tab[aria-pressed=true]{background:var(--bl);border-color:var(--bl);color:#fff}
+.panel{margin-top:20px;padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{padding:7px 14px;border-radius:999px;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.2);font-size:.88rem}
+.per{display:inline-flex;gap:6px;margin-top:34px;padding:5px;border-radius:14px;background:var(--card);border:1px solid var(--line);flex-wrap:wrap}
+.per button{border:0;background:none;padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:600;font-size:.88rem;color:var(--mut)}
+.per button[aria-pressed=true]{background:linear-gradient(135deg,var(--bl),var(--pu));color:#fff}
+.tar{display:flex;flex-direction:column}
+.tar.hot{border-color:rgba(139,92,246,.6);box-shadow:0 0 50px -24px var(--pu)}
+.price{font:600 1.7rem var(--fd);margin:18px 0 4px}.price small{font:400 .85rem var(--fb);color:var(--mut)}
+.lad{margin-top:16px;padding:14px;border-radius:14px;background:rgba(34,211,238,.06);border:1px solid rgba(34,211,238,.18);display:grid;gap:9px}
+.lt{font-size:.78rem;color:var(--cy);font-weight:600}
+.lr{display:grid;grid-template-columns:52px 1fr 40px auto;gap:8px;align-items:center;font-size:.82rem}
+.lm{color:var(--mut)}.lb{height:6px;border-radius:3px;background:rgba(255,255,255,.08);overflow:hidden}
+.lb i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--bl),var(--cy))}
+.ld{color:var(--cy);font-weight:700}.lp{text-align:right;font-weight:600}.lp small{color:var(--mut);font-weight:400;font-size:.72rem}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(47,123,255,.6)}100%{box-shadow:0 0 0 16px rgba(47,123,255,0)}}
+.tar ul{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px;font-size:.9rem;flex:1}
+.tar li{padding-left:22px;position:relative}.tar li::before{content:"";position:absolute;left:2px;top:.5em;width:9px;height:5px;border-left:2px solid var(--cy);border-bottom:2px solid var(--cy);transform:rotate(-45deg)}
+.scroll{overflow-x:auto;margin-top:44px;border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:13px 16px;text-align:center;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:#0a1a2f}
+thead th{font-family:var(--fd);font-weight:500;font-size:.82rem}
+tr:last-child td{border-bottom:0}.y{color:var(--cy)}.n{color:#4b5b73}
+.eq .ic{width:42px;height:42px;border-radius:12px;background:rgba(47,123,255,.15);color:var(--cy);display:grid;place-items:center;margin-bottom:16px}
+.eq svg{width:22px;height:22px}
+.steps{counter-reset:s}.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--bl),var(--pu));font:600 .9rem var(--fd);margin-bottom:16px}
+.fb{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;padding:44px;border-radius:26px;background:var(--card);border:1px solid var(--line)}
+form{display:grid;gap:13px}.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{display:grid;gap:6px;font-size:.84rem;color:var(--mut)}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--text);background:rgba(5,10,18,.6);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+select option{background:#0a1a2f}textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--bl);box-shadow:0 0 0 3px rgba(47,123,255,.3)}
+.ck{display:flex;gap:10px;align-items:flex-start;font-size:.84rem}.ck input{width:20px;height:20px;margin-top:2px;flex:none}
+.ck a,.lnk{color:var(--cy);text-decoration:underline;cursor:pointer;background:none;border:0;padding:0}
+.note{min-height:1.4em;font-size:.9rem}.ok{color:var(--cy)}.er{color:#ff8080}.hp{position:absolute;left:-9999px}
+.cl{display:grid;gap:10px;margin-top:22px;color:var(--mut);font-size:.95rem}.cl b{color:var(--text);font-weight:600}
+.soc{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.soc a{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--text);transition:transform .25s,border-color .25s,box-shadow .25s,color .25s}
+.soc a[hidden]{display:none}.soc svg{width:22px;height:22px}
+.soc a:hover{transform:translateY(-3px);border-color:var(--cy);color:var(--cy);box-shadow:0 10px 26px -12px var(--cy)}
+.soc a.main{background:linear-gradient(135deg,var(--bl),#1c5fe0);border-color:transparent;color:#fff}
+footer{border-top:1px solid var(--line);padding:56px 0 100px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer ul{list-style:none;padding:0;display:grid;gap:8px;color:var(--mut);font-size:.92rem}
+.cp{margin-top:36px;color:var(--mut);font-size:.84rem}
+dialog{margin:auto;max-width:min(560px,92vw);padding:28px;border-radius:18px;border:1px solid var(--line);background:#0a1a2f;color:var(--text)}
+dialog::backdrop{background:rgba(0,0,0,.6)}dialog p{color:var(--mut);margin:12px 0 20px;font-size:.93rem}
+.top{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 88px);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(5,10,18,.85);cursor:pointer;display:none;z-index:40}
+.fab{display:none}
+@media (max-width:960px){
+ section{padding:68px 0}.hg,.fb,.fg{grid-template-columns:1fr}.fb{padding:26px}
+ .g4,.g3{grid-template-columns:1fr 1fr}.burger{display:block}
+ nav{position:absolute;top:100%;left:0;right:0;background:#050A12;flex-direction:column;gap:0;padding:6px 18px 14px;display:none;border-bottom:1px solid var(--line)}
+ nav.open{display:flex}nav a{padding:13px 0;font-size:1rem}
+ .hero{padding-top:100px}.vis{max-width:380px}
+ .fab{display:flex;position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:45;width:56px;height:56px;min-height:0;padding:0;border-radius:50%;animation:ring 2.2s ease-out infinite}
+ .fab svg{width:26px;height:26px}
+}
+@media (max-width:600px){.g4,.g3,.two{grid-template-columns:1fr}.cta .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="w bar">
+ <a class="logo" href="#home"><i></i>SAMPRO <span>GROUP</span></a>
+ <nav id="nav" aria-label="Меню"></nav>
+ <div class="tools"><div class="lang" role="group" aria-label="Язык"><button data-l="0" aria-pressed="true">RU</button><button data-l="1" aria-pressed="false">UZ</button></div><button class="burger" id="bg" aria-label="Меню" aria-expanded="false">☰</button></div>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="w hg">
+ <div>
+  <h1 data-u="Biznesni avtomatlashtirish. <em>Oʻsish</em> uchun texnologiyalar.">Автоматизация бизнеса. <em>Технологии</em> для роста.</h1>
+  <p class="sub" data-u="Dasturiy yechimlar, POS-tizimlar va savdo uskunalari: doʻkonlar, restoranlar, kafelar va boshqa biznes turlari uchun." data-h="1">Программные решения, POS-системы и торговое оборудование для магазинов, ресторанов, кафе и других видов бизнеса.</p>
+  <div class="cta"><a class="btn bp" href="#directions" data-u="Yechim tanlash">Подобрать решение</a><a class="btn bg" href="#tariffs" data-u="Tariflarni koʻrish">Посмотреть тарифы</a></div>
+ </div>
+ <svg class="vis" viewBox="0 0 400 340" fill="none" aria-hidden="true">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2f7bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+  <rect x="40" y="30" width="250" height="170" rx="16" fill="#0b1c33" stroke="url(#g)" stroke-width="2"/>
+  <rect x="58" y="48" width="214" height="22" rx="6" fill="#132a49"/>
+  <rect x="58" y="82" width="100" height="14" rx="5" fill="#2f7bff"/><rect x="58" y="106" width="150" height="10" rx="5" fill="#1d3a63"/><rect x="58" y="126" width="120" height="10" rx="5" fill="#1d3a63"/><rect x="58" y="146" width="140" height="10" rx="5" fill="#1d3a63"/>
+  <rect x="200" y="84" width="72" height="72" rx="10" fill="#132a49"/><path d="M214 140l16-22 14 12 16-26" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+  <path d="M150 200v34h-30v10h100v-10h-30v-34" fill="#0b1c33" stroke="#2f7bff" stroke-opacity=".6"/>
+  <rect x="270" y="190" width="100" height="62" rx="10" fill="#0b1c33" stroke="#8b5cf6"/>
+  <rect x="290" y="130" width="60" height="70" rx="3" fill="#e9eef7"/><path d="M298 146h44M298 158h36M298 170h40M298 182h28" stroke="#9fb0c8" stroke-width="3"/>
+  <rect x="60" y="262" width="150" height="40" rx="12" fill="#0b1c33" stroke="#22d3ee" stroke-opacity=".6"/><path d="M80 282h110" stroke="#ff4d5e" stroke-width="3" stroke-linecap="round"/>
+ </svg>
+</div></section>
+
+<section id="directions"><div class="w">
+ <h2 data-u="Turli yoʻnalishdagi biznes uchun yechimlar">Решения для разных направлений бизнеса</h2>
+ <div class="tabs" id="tabs"></div><div class="panel" id="panel"></div>
+</div></section>
+
+<section id="solutions"><div class="w">
+ <h2 data-u="Biznesni boshqarish uchun hamma narsa">Всё необходимое для управления бизнесом</h2>
+ <div class="grid g4" id="svc"></div>
+</div></section>
+
+<section id="tariffs"><div class="w">
+ <h2 data-u="Mos tarifni tanlang">Выберите подходящий тариф</h2>
+ <p class="sub" data-u="Savdo, tovarlar, ombor va xodimlarni boshqarish vositalari. Tarifni biznes vazifalariga qarab tanlang.">Инструменты для управления продажами, товарами, складом и персоналом. Подберите тариф в соответствии с задачами вашего бизнеса.</p>
+  <div class="grid g3" id="tar"></div>
+ <div class="scroll"><table id="cmp"></table></div>
+</div></section>
+
+<section id="equipment"><div class="w">
+ <h2 data-u="Biznesni avtomatlashtirish uchun uskunalar">Оборудование для автоматизации бизнеса</h2>
+ <div class="grid g4 eq" id="eq"></div>
+ <div class="cta"><button class="btn bp" data-s="4" id="eqb" data-u="Uskunalar boʻyicha maslahat olish">Получить консультацию по оборудованию</button></div>
+</div></section>
+
+<section><div class="w">
+ <h2 data-u="Yechimni qanday olish mumkin">Как получить решение</h2>
+ <div class="grid g4 steps" id="st"></div>
+</div></section>
+
+<section id="contacts"><div class="w">
+ <div class="fb" id="fsec">
+  <div>
+   <h2 data-u="Biznesingiz uchun yechim tanlab beramiz">Подберём решение для вашего бизнеса</h2>
+   <div class="cl">
+    <p><b data-u="Shahar:">Город:</b> <span data-u="Samarqand">Самарканд</span></p>
+    
+    <p><b data-u="Telefon:">Телефон:</b> <a href="tel:+998990486075">+998 99 048 60 75</a></p>
+    
+    
+    
+    
+   </div>
+   <div class="soc"><a class="main" href="tel:+998990486075" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></a><a href="https://t.me/sampro_group" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/></svg></a><a class="wa" hidden target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.7-.9z"/></svg></a><a href="https://instagram.com/sampro.uz" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M16.5 7.5h.01"/></svg></a><a class="em" hidden aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></a></div>
+  </div>
+  <form id="f" novalidate>
+   <div class="two"><label><span data-u="Ism">Имя</span><input name="name" autocomplete="name" required></label><label><span data-u="Telefon raqami">Номер телефона</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label></div>
+   <label><span data-u="Biznes nomi (ixtiyoriy)">Название бизнеса (необязательно)</span><input name="biz" autocomplete="organization"></label>
+   <div class="two"><label><span data-u="Biznes turi">Тип бизнеса</span><select name="type" id="ty"></select></label><label><span data-u="Qiziqtirgan xizmat yoki tarif">Интересующая услуга или тариф</span><select name="service" id="sv"></select></label></div>
+   <label><span data-u="Izoh (ixtiyoriy)">Комментарий (необязательно)</span><textarea name="comment"></textarea></label>
+   <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <label class="ck"><input type="checkbox" name="consent" required><span><span data-u="Shaxsiy maʼlumotlarni qayta ishlashga roziman." >Согласен на обработку персональных данных.</span> <button type="button" class="lnk" id="pp" data-u="Maxfiylik siyosati">Политика конфиденциальности</button></span></label>
+   <button class="btn bp" type="submit" data-u="Ariza yuborish">Отправить заявку</button>
+   <p class="note" id="nt" role="status"></p>
+  </form>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="w"><div class="fg">
+ <div><a class="logo" href="#home"><i></i>SAMPRO <span>GROUP</span></a><p class="sub" style="font-size:.92rem" data-u="Biznesni avtomatlashtirish: dasturiy yechimlar, POS-tizimlar va savdo uskunalari.">Автоматизация бизнеса: программные решения, POS-системы и торговое оборудование.</p></div>
+ <ul id="fn"></ul>
+ <div><div class="soc"><a class="main" href="tel:+998990486075" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></a><a href="https://t.me/sampro_group" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/></svg></a><a class="wa" hidden target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.7-.9z"/></svg></a><a href="https://instagram.com/sampro.uz" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M16.5 7.5h.01"/></svg></a><a class="em" hidden aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></a></div><p style="margin-top:16px;color:var(--mut);font-size:.92rem"><a href="tel:+998990486075">+998 99 048 60 75</a></p><p style="margin-top:10px;font-size:.92rem"><button class="lnk" id="pp2" data-u="Maxfiylik siyosati">Политика конфиденциальности</button></p></div>
+</div><p class="cp">© SAMPRO GROUP. All rights reserved.</p></div></footer>
+
+<a class="btn bp fab" href="tel:+998990486075" aria-label="Позвонить / Qoʻngʻiroq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></a>
+<button class="top" id="top" aria-label="Наверх">↑</button>
+<dialog id="dl"><h3 data-u="Maxfiylik siyosati">Политика конфиденциальности</h3>
+<p data-u="Biz formada koʻrsatilgan ismingiz, telefon raqamingiz va izohingizni faqat siz bilan bogʻlanish va yechim taklif qilish uchun ishlatamiz. Maʼlumotlar uchinchi shaxslarga sotilmaydi. Oʻchirishni soʻrash uchun biz bilan bogʻlaning.">Мы используем имя, телефон и комментарий из формы только для связи с вами и подготовки предложения. Данные не передаются третьим лицам в коммерческих целях. Чтобы удалить свои данные, свяжитесь с нами.</p>
+<button class="btn bp" id="dc" data-u="Yopish">Закрыть</button></dialog>
+
+<script>
+/* Настройки: endpoint — ссылка Google Apps Script (см. apps-script.gs) */
+const CFG={endpoint:"",whatsapp:"",email:""};
+let L=0,per=1,cat=0;const $=s=>document.querySelector(s),t=a=>a[L];
+const fmt=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,"\u00a0");
+const NAV=[["home",["Главная","Bosh sahifa"]],["directions",["Направления","Yoʻnalishlar"]],["solutions",["Решения","Yechimlar"]],["tariffs",["Тарифы","Tariflar"]],["equipment",["Оборудование","Uskunalar"]],["contacts",["Контакты","Aloqa"]]];
+const D=[
+{n:["Общественное питание","Umumiy ovqatlanish"],i:[["Рестораны","Restoranlar"],["Кафе","Kafelar"],["Кофейни","Qahvaxonalar"],["Фастфуд","Fastfud"],["Пиццерии","Pitseriyalar"],["Пекарни","Nonvoyxonalar"],["Кондитерские","Qandolatxonalar"],["Столовые","Oshxonalar"],["Доставка еды","Ovqat yetkazib berish"]],d:["Заказы, меню, кухня, столы, техкарты и продажи. Для ресторанов с производством подходит тариф «Универсальный».","Buyurtmalar, menyu, oshxona, stollar, texnologik xaritalar va savdo. Ishlab chiqarishli restoranlar uchun “Universal” tarifi mos."]},
+{n:["Торговля","Savdo"],i:[["Продуктовые магазины","Oziq-ovqat doʻkonlari"],["Супермаркеты","Supermarketlar"],["Мини-маркеты","Mini-marketlar"],["Магазины одежды","Kiyim doʻkonlari"],["Магазины обуви","Poyabzal doʻkonlari"],["Магазины электроники","Elektronika doʻkonlari"],["Аптеки","Dorixonalar"],["Бутики","Butiklar"],["Оптовая торговля","Ulgurji savdo"]],d:["Учёт товаров, продажи, склад, поставки и отчётность. Подойдёт «Базовый» или «Стартовый».","Tovarlar hisobi, savdo, ombor, yetkazib berishlar va hisobotlar. “Bazaviy” yoki “Boshlangʻich” tarif mos keladi."]},
+{n:["Услуги","Xizmatlar"],i:[["Салоны красоты","Goʻzallik salonlari"],["Барбершопы","Barbershoplar"],["Фитнес-центры","Fitnes markazlar"],["Сервисные центры","Servis markazlari"],["Другие предприятия сферы услуг","Boshqa xizmat koʻrsatish korxonalari"]],d:["Продажи, база клиентов и управление персоналом в одной системе.","Savdo, mijozlar bazasi va xodimlarni boshqarish yagona tizimda."]},
+{n:["Другие направления","Boshqa yoʻnalishlar"],i:[["Склады","Omborlar"],["Производственные предприятия","Ishlab chiqarish korxonalari"],["Небольшие сети магазинов","Kichik doʻkonlar tarmogʻi"],["Предприятия с несколькими торговыми точками","Bir nechta savdo nuqtali korxonalar"]],d:["Складской учёт, движение товаров и отчётность. Условия для нескольких точек уточняйте у специалиста.","Ombor hisobi, tovarlar harakati va hisobotlar. Bir nechta nuqta shartlarini mutaxassisdan aniqlang."]}];
+const S=[
+[["POS-системы","POS-tizimlar"],["Программы для управления продажами, заказами, кассой и торговыми процессами.","Savdo, buyurtmalar, kassa va savdo jarayonlarini boshqarish dasturlari."]],
+[["Автоматизация ресторанов","Restoranlarni avtomatlashtirish"],["Управление заказами, меню, кухней, столами, техкартами и продажами.","Buyurtmalar, menyu, oshxona, stollar, texnologik xaritalar va savdoni boshqarish."]],
+[["Автоматизация магазинов","Doʻkonlarni avtomatlashtirish"],["Учёт товаров, продажи, склад, поставки, движение товаров и отчётность.","Tovarlar hisobi, savdo, ombor, yetkazib berish, tovarlar harakati va hisobotlar."]],
+[["Складской учёт","Ombor hisobi"],["Контроль остатков, поступлений, списаний и движения товаров.","Qoldiqlar, kirimlar, hisobdan chiqarishlar va tovarlar harakati nazorati."]],
+[["Торговое оборудование","Savdo uskunalari"],["POS-моноблоки, принтеры чеков, сканеры штрихкодов, весы и другое оборудование.","POS-monobloklar, chek printerlari, shtrix-kod skanerlari, tarozilar va boshqa uskunalar."]],
+[["Учёт и аналитика","Hisob va analitika"],["Инструменты для контроля продаж, финансовых показателей и работы персонала.","Savdo, moliyaviy koʻrsatkichlar va xodimlar ishini nazorat qilish vositalari."]],
+[["Программное обеспечение","Dasturiy taʼminot"],["Подбор подходящих программных решений для разных типов предприятий.","Turli korxonalar uchun mos dasturiy yechimlarni tanlash."]],
+[["Подбор и внедрение","Tanlash va joriy etish"],["Помощь в выборе оборудования и программ, приобретении и первоначальной настройке в рамках предоставляемых услуг.","Taqdim etiladigan xizmatlar doirasida uskuna va dasturlarni tanlash, sotib olish va dastlabki sozlashda yordam."]]];
+const T=[
+{n:["Стартовый","Boshlangʻich"],p:134700,d:["Для начинающего бизнеса — одна торговая точка.","Yangi boshlayotgan biznes uchun — bitta savdo nuqtasi."]},
+{n:["Базовый","Bazaviy"],p:224500,d:["Для растущего бизнеса со складом и несколькими сотрудниками.","Ombori va bir nechta xodimi bor oʻsayotgan biznes uchun."]},
+{n:["Универсальный","Universal"],p:269400,hot:1,d:["Для ресторанов и бизнесов с производством — полный функционал.","Restoranlar va ishlab chiqarishli biznes uchun — toʻliq funksiya."]}];
+const A=["+","−"];
+const FR=[
+[["1 торговая точка","1 ta savdo nuqtasi"],[1,1,1]],
+[["Неограниченное количество пользователей","Cheksiz foydalanuvchilar soni"],[1,1,1]],
+[["Управление товарами","Tovarlarni boshqarish"],[1,1,1]],
+[["Продажи и чеки","Savdo va cheklar"],[1,1,1]],
+[["База клиентов","Mijozlar bazasi"],[1,1,1]],
+[["Управление персоналом","Xodimlarni boshqarish"],[1,1,1]],
+[["Отчётность","Hisobotlar"],[["Базовая","Oddiy"],["Расширенная","Kengaytirilgan"],["Расширенная","Kengaytirilgan"]]],
+[["Складской учёт","Ombor hisobi"],[1,1,1]],
+[["Учёт поставок","Yetkazib berishlar hisobi"],[0,1,1]],
+[["Движение товаров","Tovarlar harakati"],[0,1,1]],
+[["Технологические карты","Texnologik xaritalar"],[1,1,1]],
+[["Рецептуры","Retseptlar"],[0,0,1]],
+[["Учёт порций","Porsiyalar hisobi"],[0,0,1]],
+[["Учёт потерь при обработке","Qayta ishlashdagi yoʻqotishlar hisobi"],[1,1,1]],
+[["Поддержка каждый день","Har kuni qoʻllab-quvvatlash"],[1,1,1]]];
+const E=[
+[["POS-моноблоки","POS-monobloklar"],["Рабочее место кассира в одном устройстве.","Kassir ish oʻrni bitta qurilmada."],"M4 5h16v10H4zM9 19h6M12 15v4"],
+[["Сенсорные терминалы","Sensorli terminallar"],["Быстрый ввод заказов и продаж касанием.","Buyurtma va savdoni teginish orqali tez kiritish."],"M7 3h10v18H7zM11 18h2"],
+[["Принтеры чеков","Chek printerlari"],["Печать чеков и заказов для кухни.","Cheklar va oshxona buyurtmalarini chop etish."],"M7 8V3h10v5M5 8h14v8H5zM8 14h8v7H8z"],
+[["Сканеры штрихкодов","Shtrix-kod skanerlari"],["Быстрое добавление товаров в чек.","Tovarlarni chekka tez qoʻshish."],"M4 7V4h3M20 7V4h-3M4 17v3h3M20 17v3h-3M7 12h10"],
+[["Электронные весы","Elektron tarozilar"],["Взвешивание весового товара при продаже.","Sotuvda tortiladigan tovarni tortish."],"M5 20h14L17 8H7zM9 8a3 3 0 016 0"],
+[["Денежные ящики","Pul qutilari"],["Безопасное хранение наличных на кассе.","Kassada naqd pulni xavfsiz saqlash."],"M3 9h18v10H3zM3 9l3-5h12l3 5M9 14h6"],
+[["Дополнительное торговое оборудование","Qoʻshimcha savdo uskunalari"],["Другое оборудование под задачи вашего бизнеса.","Biznes vazifalaringizga mos boshqa uskunalar."],"M12 5v14M5 12h14"]];
+const ST=[["Выберите интересующее направление или тариф.","Qiziqtirgan yoʻnalish yoki tarifni tanlang."],["Оставьте заявку с контактными данными.","Aloqa maʼlumotlari bilan ariza qoldiring."],["Специалист уточнит задачи вашего бизнеса.","Mutaxassis biznesingiz vazifalarini aniqlaydi."],["Получите предложение по программному обеспечению и оборудованию.","Dasturiy taʼminot va uskunalar boʻyicha taklif oling."]];
+const BT=[["Общественное питание","Umumiy ovqatlanish"],["Торговля","Savdo"],["Услуги","Xizmatlar"],["Склад или производство","Ombor yoki ishlab chiqarish"],["Другое","Boshqa"]];
+const SV=[["Подобрать решение","Yechim tanlash"],["Тариф «Стартовый»","“Boshlangʻich” tarifi"],["Тариф «Базовый»","“Bazaviy” tarifi"],["Тариф «Универсальный»","“Universal” tarifi"],["Консультация по оборудованию","Uskunalar boʻyicha maslahat"]];
+const PER=[[1,0],[3,5],[6,10],[12,15]];
+const U={mo:["месяц","oy"],m:["мес.","oy"],wo:["Без скидки","Chegirmasiz"],ds:["Скидка","Chegirma"],tot:["Итого","Jami"],btn:["Подключить тариф","Tarifni ulash"],pl:["Период оплаты","Toʻlov davri"],sv:["Выгода при оплате вперёд","Oldindan toʻlashdagi foyda"],ok:["Заявка отправлена. Мы свяжемся с вами.","Ariza yuborildi. Siz bilan bogʻlanamiz."],need:["Укажите имя, телефон и поставьте согласие.","Ism, telefon kiriting va rozilik belgilang."],nc:["Форма пока не подключена к серверу заявок. Напишите нам в Telegram или позвоните.","Forma hali ariza serveriga ulanmagan. Telegramda yozing yoki qoʻngʻiroq qiling."],fail:["Не удалось отправить. Напишите нам в Telegram.","Yuborib boʻlmadi. Telegramda yozing."],wait:["Подождите немного перед повторной отправкой.","Qayta yuborishdan oldin biroz kuting."],cmp:["Сравнение тарифов","Tariflarni solishtirish"]};
+
+function draw(){
+ $("#nav").innerHTML=NAV.map(([h,n])=>`<a href="#${h}">${t(n)}</a>`).join("");
+ $("#fn").innerHTML=NAV.map(([h,n])=>`<li><a href="#${h}">${t(n)}</a></li>`).join("");
+ $("#tabs").innerHTML=D.map((c,i)=>`<button class="tab" data-c="${i}" aria-pressed="${i==cat}">${t(c.n)}</button>`).join("");
+ const c=D[cat];$("#panel").innerHTML=`<p>${t(c.d)}</p><div class="chips">${c.i.map(x=>`<span>${t(x)}</span>`).join("")}</div>`;
+ $("#svc").innerHTML=S.map(s=>`<article class="card"><h3>${t(s[0])}</h3><p>${t(s[1])}</p></article>`).join("");
+ $("#tar").innerHTML=T.map((x,i)=>{
+  const calc=`<div class="lad"><div class="lt">${t(U.sv)}</div>${PER.filter(q=>q[1]).map(([m,d])=>{const full=x.p*m,off=full*d/100;return `<div class="lr"><span class="lm">${m} ${t(U.m)}</span><span class="lb"><i style="width:${d*6}%"></i></span><span class="ld">−${d}%</span><span class="lp">${fmt(full-off)}<small> UZS</small></span></div>`}).join("")}</div>`;
+  const li=FR.filter(r=>r[1][i]).map(r=>{const v=r[1][i];return `<li>${typeof v=="object"?t(v)+" "+t(r[0]).toLowerCase():t(r[0])}</li>`}).join("");
+  return `<article class="card tar ${x.hot?"hot":""}"><h3>${t(x.n)}</h3><p>${t(x.d)}</p><div class="price">${fmt(x.p)} UZS <small>/ ${t(U.mo)}</small></div><div class="calc">${calc}</div><ul>${li}</ul><button class="btn ${x.hot?"bp":"bg"}" data-s="${i+1}">${t(U.btn)}</button></article>`}).join("");
+ $("#cmp").innerHTML=`<thead><tr><th>${t(U.cmp)}</th>${T.map(x=>`<th>${t(x.n)}</th>`).join("")}</tr></thead><tbody>${FR.map(r=>`<tr><td>${t(r[0])}</td>${r[1].map(v=>`<td>${typeof v=="object"?t(v):v?'<span class="y">✓</span>':'<span class="n">—</span>'}</td>`).join("")}</tr>`).join("")}</tbody>`;
+ $("#eq").innerHTML=E.map(e=>`<article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${e[2]}"/></svg></div><h3>${t(e[0])}</h3><p>${t(e[1])}</p></article>`).join("");
+ $("#st").innerHTML=ST.map(s=>`<article class="card"><p style="color:var(--text)">${t(s)}</p></article>`).join("");
+ const ty=$("#ty").selectedIndex,sv=$("#sv").selectedIndex;
+ $("#ty").innerHTML=BT.map(o=>`<option value="${o[0]}">${t(o)}</option>`).join("");
+ $("#sv").innerHTML=SV.map(o=>`<option value="${o[0]}">${t(o)}</option>`).join("");
+ $("#ty").selectedIndex=Math.max(ty,0);$("#sv").selectedIndex=Math.max(sv,0);
+}
+function stat(){document.querySelectorAll("[data-u]").forEach(e=>{if(e.dataset.r==null)e.dataset.r=e.innerHTML;e.innerHTML=L?e.dataset.u:e.dataset.r});
+ document.documentElement.lang=L?"uz":"ru";
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.l==L));
+ document.title=L?"SAMPRO GROUP — biznesni avtomatlashtirish, POS-tizimlar, uskunalar":"SAMPRO GROUP — автоматизация бизнеса, POS-системы, оборудование";
+ $("#f [name=name]").placeholder=L?"Ismingiz":"Ваше имя";}
+function setL(l){L=l;draw();stat();try{localStorage.setItem("sg-l",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setL(+b.dataset.l));
+document.addEventListener("click",e=>{
+ const c=e.target.closest("[data-c]");if(c){cat=+c.dataset.c;draw();return}
+ const p=e.target.closest("[data-p]");if(p){per=+p.dataset.p;draw();return}
+ const s=e.target.closest("[data-s]");if(s){$("#sv").selectedIndex=+s.dataset.s;$("#fsec").scrollIntoView({behavior:"smooth",block:"center"});return}
+ if(e.target.closest("nav a")){$("#nav").classList.remove("open");$("#bg").setAttribute("aria-expanded","false")}
+ if(e.target.closest("#pp,#pp2"))$("#dl").showModal();
+});
+$("#dc").onclick=()=>$("#dl").close();
+$("#bg").onclick=()=>{const o=$("#nav").classList.toggle("open");$("#bg").setAttribute("aria-expanded",o)};
+const tp=$("#top");addEventListener("scroll",()=>{tp.style.display=scrollY>700?"block":"none"},{passive:true});tp.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+if(CFG.whatsapp){const h="https://wa.me/"+CFG.whatsapp.replace(/\D/g,"");document.querySelectorAll(".wa").forEach(a=>{a.href=h;a.hidden=false})}
+if(CFG.email)document.querySelectorAll(".em").forEach(a=>{a.href="mailto:"+CFG.email;a.hidden=false});
+/* форма */
+const t0=Date.now(),f=$("#f"),nt=$("#nt");
+f.addEventListener("submit",async e=>{
+ e.preventDefault();const d=Object.fromEntries(new FormData(f));
+ if(d.website)return;
+ if(!d.name.trim()||d.phone.replace(/\D/g,"").length<9||!d.consent){nt.className="note er";nt.textContent=t(U.need);return}
+ let last=0;try{last=+localStorage.getItem("sg-last")||0}catch(_){}
+ if(Date.now()-t0<3000||Date.now()-last<60000){nt.className="note er";nt.textContent=t(U.wait);return}
+ if(!CFG.endpoint){nt.className="note er";nt.textContent=t(U.nc);return}
+ const btn=f.querySelector("[type=submit]");btn.disabled=true;
+ try{
+  await fetch(CFG.endpoint,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({name:d.name,phone:d.phone,biz:d.biz,type:d.type,service:d.service,comment:d.comment,lang:L?"uz":"ru",page:location.href})});
+  try{localStorage.setItem("sg-last",Date.now())}catch(_){}
+  nt.className="note ok";nt.textContent=t(U.ok);f.reset();
+ }catch(_){nt.className="note er";nt.textContent=t(U.fail)}
+ btn.disabled=false;
+});
+try{const s=+localStorage.getItem("sg-l");if(s)L=1}catch(e){}
+draw();stat();
+</script>
+</body>
+</html>
